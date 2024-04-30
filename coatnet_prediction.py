@@ -11,6 +11,8 @@ sys.path.insert(1,'model')
 
 from coatnet import CoAtNet
 
+import utils.transport
+import utils.session
 device = 'cuda' if torch.cuda.is_available() else 'cpu'
 
 
